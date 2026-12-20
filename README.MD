@@ -1,4 +1,3 @@
-```markdown
 # Smart Health Symptom Checker / Medical Diagnosis Expert System
 
 An educational Python project combining a **Tkinter GUI symptom checker** with an **Experta rule-based CLI expert system**. It compares user-reported symptoms against 14 reference condition profiles using a weighted similarity index and provides structured, explainable informational reports.
@@ -133,6 +132,3 @@ Jaundice, Alzheimers, Arthritis, Tuberculosis, Asthma, Sinusitis, Epilepsy, Hear
 ## Author
 
 - GitHub: [jehanbarakat1](https://github.com/jehanbarakat1)
-```
-
-بعد لصقه في `README.md` ورفعه مع بقية الملفات (مع استبعاد `.venv` و`__pycache__` و`.git` و`symptom_checker.log`)، سيكون المستودع جاهزًا للعرض على الشركات.
